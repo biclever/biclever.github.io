@@ -26,13 +26,13 @@
   <a class="skip-link" href="#main">Skip to content</a>
 
   <nav class="topbar" aria-label="Biclever sites"><div class="container">
-    <a href="{{ '/' | relative_url }}"{% unless page.section == "tools" %} aria-current="true"{% endunless %}>Biclever Agent</a>
-    <a href="{{ '/products/' | relative_url }}"{% if page.section == "tools" %} aria-current="true"{% endif %}>Tools for BO developers</a>
+    <a href="{{ '/' | relative_url }}"{% if page.section == "tools" %} aria-current="true"{% endif %}>Tools for BO developers</a>
+    <a href="{{ '/agent/' | relative_url }}"{% unless page.section == "tools" %} aria-current="true"{% endunless %}>Biclever Agent</a>
   </div></nav>
 
   <header class="nav">
     <div class="container">
-      <a class="wordmark" href="{{ '/' | relative_url }}">biclever</a>
+      <a class="wordmark" href="{% if page.section == "tools" %}{{ '/' | relative_url }}{% else %}{{ '/agent/' | relative_url }}{% endif %}">biclever</a>
       <ul class="nav-links">
         {% for item in menu %}
         <li><a href="{{ item.url | relative_url }}"{% if page.url == item.url %} aria-current="page"{% endif %}>{{ item.name }}</a></li>

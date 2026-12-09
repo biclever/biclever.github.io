@@ -1,4 +1,4 @@
-# Main menu on the Agent site (/, /how-it-works/, /pilot/, ...)
+# Main menu on the Agent site (/agent/, /how-it-works/, /pilot/, ...)
 agent:
   - name: "How it works"
     url: "/how-it-works/"
@@ -10,7 +10,7 @@ agent:
 # Main menu inside the tools area (pages with `section: tools`)
 tools:
   - name: "Tools"
-    url: "/products/"
+    url: "/"
   - name: "PRO licenses"
     url: "/pro/"
 
@@ -32,11 +32,11 @@ footer:
   - title: "For developers"
     links:
       - name: "Tools"
-        url: "/products/"
+        url: "/"
       - name: "PRO licenses"
         url: "/pro/"
       - name: "Free tools"
-        url: "/products/#free"
+        url: "/#free"
       - name: "Docs"
         url: "/pages/"
   - title: "Company"

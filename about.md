@@ -17,4 +17,4 @@ Founded by Dmytro Bukhantsov, an SAP BusinessObjects specialist. Biclever tools 
 ## What we build
 
 - **[Biclever Agent](/how-it-works/)**: a BusinessObjects expert your team reaches by email. It builds and changes reports in your system.
-- **[Biclever tools](/products/)**: desktop tools for BO developers, from free documenters to the PRO toolset.
+- **[Biclever tools](/)**: desktop tools for BO developers, from free documenters to the PRO toolset.
