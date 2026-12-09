@@ -48,6 +48,7 @@ Fonts: Schibsted Grotesk and IBM Plex Mono from Google Fonts. Components are pla
 ### Content authoring notes
 
 - Product pages: front matter `title`, `description` (shown as the lead and on `/products/`), `date`, `published`, `weight`, `tier`. Downloads and screenshots stay in the Markdown body.
+- Unlisted product page: leave `published` out. `published: false` would not build the page at all; without it the page is built and in the sitemap (indexed), but `/products/` and `/pro/` list only `published: true`. Currently `maconomy-mcp`. A `date` in the future also skips the page (Jekyll's `future: false`).
 - Docs articles: optional `lead`, `updated` (shows "Last updated"), `wide: true` for a wider text column. Slugs are URL-significant (`permalink: pretty`).
 - Markdown renders inside `.prose` (max 40rem). Add `{:.full}` after an image to span the column.
 - Placeholders still to fill are written in square brackets, e.g. `[Founder photo]`, `[Hosting and data residency: to confirm before launch.]`. Search for `\[` before launch.
